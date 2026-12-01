@@ -110,7 +110,7 @@ Answers to request-type commands are read back with `requestFrom()`.
 |---------|------|---------|-------------|
 | `CMD_GET_VERSION` | 0x01 | - | Returns `API_VERSION` (`uint8`) |
 | `CMD_POWER_SERVOS` | 0x11 | - | Drives `POW_EN` (target byte 1 = on, else off): servos, pumps and valves |
-| `CMD_MOVE_SERVO` | 0x12 | `target:u16, speed:u16` | Moves servo 1..7 (angle 0..180, speed in deg/s, 0 = immediate) |
+| `CMD_MOVE_SERVO` | 0x12 | `target:u16, speed:u16` | Moves servo 1..7 (angle 0..270, speed in deg/s, 0 = immediate) |
 | `CMD_GET_SERVO` | 0x13 | - | Returns the current angle (`int16`) |
 | `CMD_READ_SENSOR` | 0x21 | - | Returns sensor 1..8 state (`uint8`, 1 = active) |
 | `CMD_RGB_LED` | 0x41 | `mode:u8, r:u8, g:u8, b:u8` | RGB LED (modes 0 = solid, 1 = blink, 2 = rainbow) |

@@ -3,6 +3,7 @@
 #include <stdint.h>
 #include "pca9685.h"
 
+#define SERVO_MAX_ANGLE 270
 #define SERVO_MIN_PULSE_US 500
 #define SERVO_MAX_PULSE_US 2500
 #define SERVO_PWM_PERIOD_US 20000UL

@@ -6,7 +6,7 @@ static void servo_write(servo_t *servo, int angle)
     servo->current_angle = angle;
     interrupts();
     uint32_t pulse_us = SERVO_MIN_PULSE_US +
-                        (uint32_t)angle * (SERVO_MAX_PULSE_US - SERVO_MIN_PULSE_US) / 180;
+                        (uint32_t)angle * (SERVO_MAX_PULSE_US - SERVO_MIN_PULSE_US) / SERVO_MAX_ANGLE;
     pca9685_set_channel(servo->pca, servo->channel,
                         pulse_us * PCA9685_PWM_STEPS / SERVO_PWM_PERIOD_US);
 }

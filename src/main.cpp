@@ -92,7 +92,7 @@ void setup(void)
   rgb_led_init(&led, &pca1, PCA_CH_LED_R, PCA_CH_LED_G, PCA_CH_LED_B);
 
   for (uint8_t i = 0; i < SERVO_COUNT; i++)
-    servo_init(&servos[i], &pca1, servo_channels[i], 0, 180);
+    servo_init(&servos[i], &pca1, servo_channels[i], 0, SERVO_MAX_ANGLE);
   for (uint8_t i = 0; i < SERVO_COUNT - 1; i++)
     servo_target(&servos[i], 90, 0);
   servo_target(&servos[SERVO_COUNT - 1], 150, 0);
